@@ -1,0 +1,127 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: lightgray;
+    margin: 0;
+    padding: 20px;
+}
+
+.game {
+    background-color: white;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid gray;
+}
+
+h1 {
+    color: black;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+.attempts-count {
+    background-color: #e0e0e0;
+    padding: 10px;
+    margin-bottom: 15px;
+    text-align: center;
+    border: 1px solid #ccc;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+input {
+    width: 70%;
+    padding: 8px;
+    margin-right: 5px;
+    border: 1px solid #999;
+    font-size: 16px;
+}
+
+button {
+    padding: 8px 15px;
+    background-color: #0066cc;
+    color: white;
+    border: 1px solid #004d99;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #004d99;
+}
+
+button:disabled {
+    background-color: #cccccc;
+    border-color: #999999;
+    cursor: default;
+}
+
+#restartBtn {
+    background-color: #339933;
+    border-color: #267326;
+    width: 100%;
+    margin-top: 15px;
+}
+
+#restartBtn:hover {
+    background-color: #267326;
+}
+
+.message {
+    padding: 10px;
+    margin: 10px 0;
+    text-align: center;
+    border: 1px solid;
+}
+
+.message.success {
+    background-color: #dff0d8;
+    color: #3c763d;
+    border-color: #d6e9c6;
+}
+
+.message.error {
+    background-color: #f2dede;
+    color: #a94442;
+    border-color: #ebccd1;
+}
+
+.message.info {
+    background-color: #d9edf7;
+    color: #31708f;
+    border-color: #bce8f1;
+}
+
+.history {
+    margin-top: 20px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+}
+
+.history h3 {
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+#historyList {
+    list-style-type: decimal;
+    padding-left: 25px;
+    margin: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#historyList li {
+    margin-bottom: 5px;
+    padding: 3px;
+}
+
+.hidden {
+    display: none;
+}

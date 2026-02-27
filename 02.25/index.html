@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Угадай число</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div class="game">
+        <h1>Угадай число</h1>
+        <p>Я загадал число от 1 до 100</p>
+        
+        <div class="attempts-count">
+            Попыток осталось: <span id="attemptsLeft">10</span>
+        </div>
+        
+        <div class="input-group">
+            <input type="number" id="guessInput" placeholder="Введите число" min="1" max="100">
+            <button id="checkBtn">Проверить</button>
+        </div>
+        
+        <div id="message" class="message"></div>
+        
+        <div class="history">
+            <h3>История попыток:</h3>
+            <ul id="historyList"></ul>
+        </div>
+        
+        <button id="restartBtn" class="hidden">🔄 Новая игра</button>
+    </div>
+    
+    <script src="./index.js"></script>
+</body>
+</html>
